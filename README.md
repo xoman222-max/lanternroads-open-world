@@ -1,6 +1,8 @@
 # LANTERNROADS — 3,612 Discoveries Across a Procedural Continent
 
-![make.fun bounty](https://img.shields.io/badge/make.fun-open%20world%20game%20bounty-ffb042)
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/xoman222-max/lanternroads-open-world/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/xoman222-max/lanternroads-open-world/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![node](https://img.shields.io/badge/node-22%2B-43853d)
 ![discoveries](https://img.shields.io/badge/discoveries-3%2C612-ffd97a)
